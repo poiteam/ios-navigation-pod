@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = "PoilabsNavigation"
-  s.version          = "7.3.5"
+  s.version          = "7.3.6"
   s.summary          = "Poilabs Indoor Navigation Framework"
   s.description      = "PoilabsNavigation is a framework for indoor navigation."
   s.homepage         = "https://github.com/poiteam/ios-navigation-pod"
@@ -36,7 +36,7 @@ Pod::Spec.new do |s|
   # Optional: Silence modulemap warnings
   s.module_map = nil
 
-  s.dependency 'PoilabsPositioning', '1.2.0'
+  s.dependency 'PoilabsPositioning', '1.2.2'
   s.dependency 'PoilabsSdkAnalytics', '1.0.15'
   s.dependency 'PoilabsCore', '~> 1.0.15'
 end
